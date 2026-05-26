@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+   <div>
+    <h1>Task List</h1>
+    <div id="card" class="card">
+        <div>
+        <p>Complete homework assignment</p>
+        <button onclick="alertpurcase()">Complete</button>
+        </div>
+        <div>
+          <p>Finish react progect</p>
+          <button onclick="alertpurcase()">Complete</button>
+    </div>
+    <div>
+        <p>Prepare for school</p>
+        <button onclick="alertpurcase()">Complete</button>
+    </div>
+    </div>
+    <button id="mine">Add task</button>
+   </div>
+   <script>
+
+function alertpurcase(){
+
+  alert("Completed congraglations")
+
+}
+
+var container=document.getElementById("card")
+
+const button=document.getElementById("mine")
+
+button.onclick=function(){
+
+  const task=prompt("write your task")
+
+  const newElement=document.createElement("p")
+
+  newElement.textContent=task
+
+  container.appendChild(newElement)
+
+}
+
+</script>
+</body>
+</html>
